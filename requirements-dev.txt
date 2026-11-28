@@ -1,0 +1,4 @@
+# Only needed on your own computer to rebuild the textbook index or run tests
+-r requirements.txt
+pymupdf
+pytest

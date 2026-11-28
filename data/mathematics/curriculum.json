@@ -1,0 +1,31 @@
+{
+  "curriculum": "Karnataka State Board",
+  "board": "Karnataka State Board",
+  "subject": "Mathematics",
+  "medium": "English",
+  "grades": {
+    "10": {
+      "book": "Mathematics Textbook for Class X",
+      "parts": [
+        "10th English Maths Part 1 2026-27",
+        "10th English Maths Part 2 2026-27"
+      ],
+      "topics": [
+        "Real Numbers",
+        "Polynomials",
+        "Pair of Linear Equations in Two Variables",
+        "Quadratic Equations",
+        "Arithmetic Progressions",
+        "Triangles",
+        "Coordinate Geometry",
+        "Introduction to Trigonometry",
+        "Some Applications of Trigonometry",
+        "Circles",
+        "Areas Related to Circles",
+        "Surface Areas and Volumes",
+        "Statistics",
+        "Probability"
+      ]
+    }
+  }
+}
